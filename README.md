@@ -49,5 +49,5 @@ July 2024 – September 2028 (expected)
 
 - **Location:** Piliyandala, Colombo
 - **Email:** [bashithasellapperuma07@gmail.com](mailto:bashithasellapperuma07@gmail.com)
-- **LinkedIn:** [Bashitha Sellapperuma](https://www.linkedin.com/in/bashitha-sellapperuma)
+- **LinkedIn:** [Bashitha Sellapperuma](https://www.linkedin.com/in/bashitha-sellapperuma-468043247/)
 - **GitHub:** [Bashitha07](https://github.com/Bashitha07)
