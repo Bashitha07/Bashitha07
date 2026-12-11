@@ -51,3 +51,15 @@ July 2024 – September 2028 (expected)
 - **Email:** [bashithasellapperuma07@gmail.com](mailto:bashithasellapperuma07@gmail.com)
 - **LinkedIn:** [Bashitha Sellapperuma](https://www.linkedin.com/in/bashitha-sellapperuma-468043247/)
 - **GitHub:** [Bashitha07](https://github.com/Bashitha07)
+
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software. You must include the copyright notice and this permission notice in all copies or substantial portions of the software. The software is provided **"as is"**, without warranty of any kind, express or implied.
+
+**Copyright (c) 2026 Bashitha Sellapperuma** — [it24103485@my.sliit.lk](mailto:it24103485@my.sliit.lk)
+
+See the [LICENSE](LICENSE) file for the full text of the license.
