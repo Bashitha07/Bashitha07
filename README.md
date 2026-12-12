@@ -40,10 +40,12 @@ July 2024 – September 2028 (expected)
 - [**BMS Restaurant Management System**](https://github.com/Bashitha07/BMS-Restaurant-System) — Java Spring Boot order-processing and billing system backed by a normalized relational database.
 - [**Yahtzee Game in C**](https://github.com/Bashitha07/Yahtzee-Game-Implementation-in-C) — C implementation featuring structured programming, game-state tracking, and automated score validation.
 
-## Certifications
+## Certifications & Badges
 
 - [MATLAB Onramp — MathWorks](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=b53c821f-d57e-4ead-a436-35f45316d750&)
 - [Simulink Onramp — MathWorks](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5f6b480e-25e5-47f9-8584-1727efcc674f&)
+- **Networking Basics — Cisco Networking Academy** (Dec 2026) — [Certificate](https://www.netacad.com/certificates/?issuanceId=128b1d6d-50ab-4e29-9f14-b137fbd802c3) · [Credly badge](https://www.credly.com/earner/earned/share/7b720bee-431a-44c3-bcce-00c9b0c89bb1)
+- **AWS Educate Introduction to Generative AI (Training Badge) — Amazon Web Services Training and Certification** (Dec 2026) — [Credly badge](https://www.credly.com/earner/earned/badge/2f3749dd-af05-481f-92be-de5870fcc34f)
 
 ## Contact
 
